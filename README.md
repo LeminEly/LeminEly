@@ -31,12 +31,12 @@
 
 ```yaml
 name        : Lemin Ely
-role        : Mid-Level Full-Stack Developer | Cybersecurity Enthusiast
+role        : Full-Stack Developer | Cybersecurity Enthusiast | CTF Player 
 location    : Mauritania
 university  : SUPNUM
 
 domains:
-  - Full-Stack Web & Mobile (MERN Stack)
+  - Full-Stack Web & Mobile
   - Artificial Intelligence & ML
   - IoT (Arduino, ESP32, Raspberry Pi)
   - Cybersecurity & CTF Challenges
